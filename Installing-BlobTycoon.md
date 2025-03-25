@@ -1,12 +1,16 @@
 ## Requirements
 1. Use Paper or a fork as your server software
 1. Your server software must be 1.21.4+
+1. [BlobLib](https://github.com/anjoismysign/BlobLib/wiki/Installing-BlobLib) must be installed
 
 ## Manual Installation
-0. **BlobLib is required**
 1. Go to check our official [releases](https://github.com/anjoismysign/BlobTycoon2/releases)
-2. Pick the first one that pops up, they are ordered from newest (top) to oldest (bottom).
-3. Download the jar
-4. Drop it in your server's **~/plugins/** folder
-5. If your server is already running, stop it.
-6. Start your server, you should be able to type **"/blobtycoon"**
+1. Pick the first one that pops up, they are ordered from newest (top) to oldest (bottom).
+1. Download the jar
+1. Drop it in your server's **~/plugins/** directory
+1. If your server is already running, stop it.
+1. Start your server, you should be able to type **"/blobtycoon"**
+
+## Downloader Installation 
+1. Ensure BlobLib is installed
+2. Run ``/bloblib download GitHub anjoismysign/BlobTycoon2``
